@@ -1,0 +1,40 @@
+{
+  "name": "Lacquerwell",
+  "tagline": "Paint correction & ceramic coating, Mississauga",
+  "description": "Lacquerwell Studio is a made-up paint correction and ceramic coating studio in Mississauga. Sample design by Northpage.",
+  "colors": { "bg": "#0A0A0A", "bg2": "#070707", "text": "#E3DED4", "cream": "#F3E6C8", "accent": "#E8C98A", "line": "rgba(110,115,122,.35)" },
+  "fonts": { "serif": "'Bodoni Moda', Georgia, serif", "sans": "'Manrope', system-ui, sans-serif", "href": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Manrope:wght@400;500;600&display=swap" },
+  "cta": { "label": "Get a quote", "slug": "enquire" },
+  "pages": [
+    { "slug": "", "label": "Home" },
+    { "slug": "the-work", "label": "The Work", "blurb": "Paint correction, ceramic coating and aftercare, explained step by step." },
+    { "slug": "the-bay", "label": "The Bay", "blurb": "A look inside the studio, the lights we work under, and how long your car stays with us." },
+    { "slug": "enquire", "label": "Enquire", "blurb": "Tell us about your car and we'll send back a plan and a price." }
+  ],
+  "hero": {
+    "poster": "hero/poster.webp",
+    "desktop": { "dir": "hero/d", "count": 96 },
+    "mobile": { "dir": "hero/m", "count": 96 },
+    "scrollHeight": "420vh",
+    "beats": [
+      { "from": 0.0, "to": 0.2, "pos": "top", "kicker": "Lacquerwell Studio · Mississauga", "text": "Paint, done properly." },
+      { "from": 0.34, "to": 0.58, "pos": "left", "text": "Every swirl, corrected by hand." },
+      { "from": 0.74, "to": 1.0, "pos": "bottom", "text": "Then sealed in glass.", "sub": "Ceramic coating that keeps your finish deep, glossy and easy to wash for years." }
+    ]
+  },
+  "home": {
+    "intro": { "kicker": "The studio", "title": "One car at a time, under one hard light.", "body": "We don't fix dents or sell cars. We take the paint you have, bring it back to its best, and protect it so it stays that way." },
+    "cards": [
+      { "meta": "1–2 days", "title": "Correction", "body": "Machine polishing to remove swirls, haze and light scratches. We measure the paint first and only take what we need." },
+      { "meta": "2–5 year coatings", "title": "Coating", "body": "A hard ceramic layer that makes water bead and roll off, and keeps dirt from sticking." },
+      { "meta": "Every 3–6 months", "title": "Aftercare", "body": "A gentle maintenance wash and a check-up, so the coating keeps doing its job." }
+    ],
+    "quote": { "text": "“It looks better than the day I picked it up.”", "by": "A client, Oakville" },
+    "cta": { "title": "Bring us the car you love.", "body": "Send a few photos and we'll reply with a plan and a fair price." }
+  },
+  "footer": {
+    "line": "A made-up coating studio. Correction, coating, aftercare.",
+    "address": ["4100 Sladeview Cres, Unit 6 (sample address)", "Mississauga, ON"],
+    "hours": ["Mon–Fri 8–6", "Sat by appointment", "Sun closed"]
+  }
+}
