@@ -13,3 +13,13 @@ npm run build      # outputs dist/ with relative paths, works under any sub-path
 ```
 
 Content, colours and fonts live in `src/site.json`. Run `python3 build-site.py` after adding or renaming pages.
+
+Live preview (noindex, hidden from Google): https://mikelagumbay22.github.io/lacquerwell-sample/
+
+To rebuild for GitHub Pages:
+
+```
+BASE=/lacquerwell-sample/ npm run build
+```
+
+The published site is the `gh-pages` branch (the built `dist/`). The repo stays private.
