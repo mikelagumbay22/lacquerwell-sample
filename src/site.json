@@ -1,40 +1,1055 @@
 {
-  "name": "Lacquerwell",
-  "tagline": "Paint correction & ceramic coating, Mississauga",
-  "description": "Lacquerwell Studio is a made-up paint correction and ceramic coating studio in Mississauga. Sample design by Northpage.",
-  "colors": { "bg": "#0A0A0A", "bg2": "#070707", "text": "#E3DED4", "cream": "#F3E6C8", "accent": "#E8C98A", "line": "rgba(110,115,122,.35)" },
-  "fonts": { "serif": "'Bodoni Moda', Georgia, serif", "sans": "'Manrope', system-ui, sans-serif", "href": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Manrope:wght@400;500;600&display=swap" },
-  "cta": { "label": "Get a quote", "slug": "enquire" },
-  "pages": [
-    { "slug": "", "label": "Home" },
-    { "slug": "the-work", "label": "The Work", "blurb": "Paint correction, ceramic coating and aftercare, explained step by step." },
-    { "slug": "the-bay", "label": "The Bay", "blurb": "A look inside the studio, the lights we work under, and how long your car stays with us." },
-    { "slug": "enquire", "label": "Enquire", "blurb": "Tell us about your car and we'll send back a plan and a price." }
-  ],
-  "hero": {
-    "poster": "hero/poster.webp",
-    "desktop": { "dir": "hero/d", "count": 96 },
-    "mobile": { "dir": "hero/m", "count": 96 },
-    "scrollHeight": "420vh",
-    "beats": [
-      { "from": 0.0, "to": 0.2, "pos": "top", "kicker": "Lacquerwell Studio · Mississauga", "text": "Paint, done properly." },
-      { "from": 0.34, "to": 0.58, "pos": "left", "text": "Every swirl, corrected by hand." },
-      { "from": 0.74, "to": 1.0, "pos": "bottom", "text": "Then sealed in glass.", "sub": "Ceramic coating that keeps your finish deep, glossy and easy to wash for years." }
-    ]
+ "name": "Lacquerwell",
+ "tagline": "Paint correction & ceramic coating, Mississauga",
+ "description": "Lacquerwell Studio is a made-up paint correction and ceramic coating studio in Mississauga. Sample design by Northpage.",
+ "colors": {
+  "bg": "#0A0A0A",
+  "bg2": "#070707",
+  "text": "#E3DED4",
+  "cream": "#F3E6C8",
+  "accent": "#E8C98A",
+  "line": "rgba(110,115,122,.35)"
+ },
+ "fonts": {
+  "serif": "'Bodoni Moda', Georgia, serif",
+  "sans": "'Manrope', system-ui, sans-serif",
+  "href": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Manrope:wght@400;500;600&display=swap"
+ },
+ "cta": {
+  "label": "Get a quote",
+  "slug": "enquire"
+ },
+ "pages": [
+  {
+   "slug": "",
+   "label": "Home"
   },
-  "home": {
-    "intro": { "kicker": "The studio", "title": "One car at a time, under one hard light.", "body": "We don't fix dents or sell cars. We take the paint you have, bring it back to its best, and protect it so it stays that way." },
-    "cards": [
-      { "meta": "1–2 days", "title": "Correction", "body": "Machine polishing to remove swirls, haze and light scratches. We measure the paint first and only take what we need." },
-      { "meta": "2–5 year coatings", "title": "Coating", "body": "A hard ceramic layer that makes water bead and roll off, and keeps dirt from sticking." },
-      { "meta": "Every 3–6 months", "title": "Aftercare", "body": "A gentle maintenance wash and a check-up, so the coating keeps doing its job." }
-    ],
-    "quote": { "text": "“It looks better than the day I picked it up.”", "by": "A client, Oakville" },
-    "cta": { "title": "Bring us the car you love.", "body": "Send a few photos and we'll reply with a plan and a fair price." }
+  {
+   "slug": "services",
+   "label": "Packages",
+   "blurb": "Paint correction, ceramic coating, PPF and interior detail packages with prices.",
+   "sections": [
+    {
+     "type": "pageHero",
+     "image": "polish-black",
+     "kicker": "Packages & pricing",
+     "title": "Pick your finish",
+     "body": "Prices are starting points for a mid-size sedan. SUVs and trucks add 15–25%. Every quote is confirmed after a free walk-around."
+    },
+    {
+     "type": "tiers",
+     "kicker": "Paint correction",
+     "title": "Bring the gloss back",
+     "body": "We measure paint depth on every panel before we polish, and only take off what we need to.",
+     "cta": {
+      "label": "Get a quote",
+      "slug": "enquire"
+     },
+     "items": [
+      {
+       "name": "Enhancement",
+       "meta": "1 day",
+       "price": "$450",
+       "unit": "from",
+       "body": "For newer cars that just need their shine back.",
+       "features": [
+        "Decontamination wash and clay",
+        "Single-stage polish",
+        "Removes light haze and wash marks",
+        "About 50–60% defect removal"
+       ]
+      },
+      {
+       "name": "1-Step Correction",
+       "meta": "1–2 days",
+       "price": "$750",
+       "unit": "from",
+       "featured": "Most booked",
+       "body": "The sweet spot for daily drivers with swirls.",
+       "features": [
+        "Everything in Enhancement",
+        "Paint depth readings on every panel",
+        "Compound-and-finish in one step",
+        "About 70–80% defect removal"
+       ]
+      },
+      {
+       "name": "2-Step Correction",
+       "meta": "2–3 days",
+       "price": "$1,250",
+       "unit": "from",
+       "body": "For dark paint, older cars and show finishes.",
+       "features": [
+        "Heavy cut, then refine",
+        "Wet sanding of isolated scratches",
+        "Under-hood and door jamb polish",
+        "About 90%+ defect removal"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tiers",
+     "kicker": "Ceramic coating",
+     "title": "Protection that lasts years, not weeks",
+     "body": "Every coating is applied after at least a 1-Step Correction, in our heated bay, and cured under infrared lamps.",
+     "cta": {
+      "label": "Get a quote",
+      "slug": "enquire"
+     },
+     "items": [
+      {
+       "name": "Coat 3",
+       "meta": "3-year coating",
+       "price": "$1,100",
+       "unit": "with 1-step",
+       "image": "beads-2",
+       "body": "Great for leased cars and first-time coating.",
+       "features": [
+        "One layer on paint",
+        "Wheels faces coated",
+        "Glass water repellent",
+        "Free 3-month check-up"
+       ]
+      },
+      {
+       "name": "Coat 5",
+       "meta": "5-year coating",
+       "price": "$1,650",
+       "unit": "with 1-step",
+       "image": "beads",
+       "featured": "Best value",
+       "body": "Our favourite balance of gloss, protection and price.",
+       "features": [
+        "Two layers on paint",
+        "Wheels, calipers and trim",
+        "Glass and headlights",
+        "Yearly inspection for 5 years"
+       ]
+      },
+      {
+       "name": "Coat 7",
+       "meta": "7-year coating",
+       "price": "$2,350",
+       "unit": "with 2-step",
+       "image": "polish-reflect",
+       "body": "Show-car depth for cars you plan to keep.",
+       "features": [
+        "Three layers plus top coat",
+        "Full wheels-off coating",
+        "Interior leather and fabric guard",
+        "Yearly inspection for 7 years"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tiers",
+     "kicker": "Paint protection film",
+     "title": "Clear armour for the parts that take a beating",
+     "body": "Self-healing urethane film, cut by hand and wrapped around the edges so it is near invisible.",
+     "cta": {
+      "label": "Get a quote",
+      "slug": "enquire"
+     },
+     "items": [
+      {
+       "name": "Partial Front",
+       "meta": "1 day",
+       "price": "$1,450",
+       "unit": "from",
+       "image": "ppf-hood-2",
+       "body": "Bumper, mirrors and the front 18 inches of hood and fenders.",
+       "features": [
+        "Self-healing gloss film",
+        "10-year film warranty",
+        "Wrapped edges where possible"
+       ]
+      },
+      {
+       "name": "Full Front",
+       "meta": "2 days",
+       "price": "$2,650",
+       "unit": "from",
+       "image": "ppf-hood",
+       "featured": "Most popular",
+       "body": "Full hood, fenders, bumper, mirrors and headlights.",
+       "features": [
+        "No visible line across the hood",
+        "Headlight and fog light film",
+        "10-year film warranty"
+       ]
+      },
+      {
+       "name": "Full Body",
+       "meta": "4–5 days",
+       "price": "$6,800",
+       "unit": "from",
+       "image": "ppf-door",
+       "body": "Every painted panel, wrapped. Gloss or satin.",
+       "features": [
+        "Includes 1-Step Correction",
+        "Coating on top of film",
+        "Door edges and cups included"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "split",
+     "image": "interior-seat",
+     "reverse": true,
+     "kicker": "Interior detail",
+     "title": "The inside matters too",
+     "body": [
+      "A full interior reset: vents, seams and rails steamed, carpets extracted, leather cleaned and conditioned. Add a fabric and leather coating so spills wipe away."
+     ],
+     "bullets": [
+      "Interior Refresh · 3 hrs · $250",
+      "Full Interior Detail · 5 hrs · $395",
+      "Leather & Fabric Coating · add $180"
+     ],
+     "cta": {
+      "label": "Get a quote",
+      "slug": "enquire"
+     }
+    },
+    {
+     "type": "cards",
+     "kicker": "Add-ons",
+     "title": "Little extras",
+     "cols": 4,
+     "items": [
+      {
+       "meta": "$90",
+       "title": "Headlight restore",
+       "body": "Yellowed lenses sanded, polished and coated."
+      },
+      {
+       "meta": "$150",
+       "title": "Wheels-off coating",
+       "body": "Barrels, faces and calipers coated."
+      },
+      {
+       "meta": "$120",
+       "title": "Glass coating",
+       "body": "Every window, so rain beads off at 60 km/h."
+      },
+      {
+       "meta": "$80",
+       "title": "Engine bay",
+       "body": "Gently cleaned and dressed. No pressure washer."
+      }
+     ]
+    },
+    {
+     "type": "ctaBand",
+     "title": "Not sure which one?",
+     "body": "Tell us about the car and how you use it. We will recommend the least you need."
+    }
+   ]
   },
-  "footer": {
-    "line": "A made-up coating studio. Correction, coating, aftercare.",
-    "address": ["4100 Sladeview Cres, Unit 6 (sample address)", "Mississauga, ON"],
-    "hours": ["Mon–Fri 8–6", "Sat by appointment", "Sun closed"]
+  {
+   "slug": "process",
+   "label": "Process",
+   "blurb": "How a correction and coating job runs, step by step.",
+   "sections": [
+    {
+     "type": "pageHero",
+     "image": "polisher",
+     "kicker": "Our process",
+     "title": "Two to three days, done properly",
+     "body": "Nothing is rushed and nothing is guessed. Here is exactly what happens to your car."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Walk-around",
+       "time": "30 min · with you",
+       "body": "We look at the car together under our inspection light, mark the areas you care about and agree on the plan and price."
+      },
+      {
+       "title": "Decontamination wash",
+       "time": "2–3 hours",
+       "body": "Snow foam, two-bucket hand wash, iron remover and clay. Wheels come off for coating packages."
+      },
+      {
+       "title": "Paint readings",
+       "time": "45 min",
+       "body": "We measure paint depth on every panel so we know exactly how much clear coat we can safely work with."
+      },
+      {
+       "title": "Correction",
+       "time": "1–2 days",
+       "body": "Machine polishing panel by panel under daylight-balanced lamps, checking each pass with a swirl-finder light."
+      },
+      {
+       "title": "Panel wipe",
+       "time": "1 hour",
+       "body": "Every polishing oil is wiped off so the coating bonds to bare, clean clear coat."
+      },
+      {
+       "title": "Coating & cure",
+       "time": "Overnight",
+       "body": "Layers go on by hand, one panel at a time, then cure under infrared lamps in our heated bay."
+      },
+      {
+       "title": "Final inspection",
+       "time": "1 hour",
+       "body": "A last check under three kinds of light, then photos for your file."
+      },
+      {
+       "title": "Hand-over",
+       "time": "20 min · with you",
+       "body": "We walk you through the car, show you how to wash it, and send you home with a care kit."
+      }
+     ]
+    },
+    {
+     "type": "split",
+     "image": "ppf-heat",
+     "title": "Film, fitted by hand",
+     "body": [
+      "We cut paint protection film from patterns, then trim and wrap edges by hand so the film disappears. Heat sets it into every curve, and it self-heals light scratches in the sun."
+     ],
+     "bullets": [
+      "10-year film warranty",
+      "Gloss or satin finish",
+      "Removable without damage"
+     ]
+    },
+    {
+     "type": "split",
+     "image": "polish-door",
+     "reverse": true,
+     "title": "You get the numbers",
+     "body": [
+      "Every job comes with a short report: paint readings before and after, photos under inspection light, products used, and your care schedule. Keep it with the car's papers; it helps at resale."
+     ]
+    },
+    {
+     "type": "faq",
+     "kicker": "Good to know",
+     "title": "Questions, answered",
+     "items": [
+      {
+       "q": "How long will my car be with you?",
+       "a": "One day for an enhancement or interior detail, two to three days for correction and coating, and up to five days for full-body film. We will give you a firm date at drop-off."
+      },
+      {
+       "q": "Do I need correction before a ceramic coating?",
+       "a": "Yes. A coating locks in whatever is underneath, swirls included, so we always polish first. Even new cars usually need a light polish."
+      },
+      {
+       "q": "Is ceramic coating the same as PPF?",
+       "a": "No. A coating is a thin, hard layer that adds gloss and makes washing easy. Film is a thicker, flexible layer that stops rock chips. Many clients do film on the front and coating everywhere else."
+      },
+      {
+       "q": "Can I take it through a car wash after?",
+       "a": "Please avoid brush washes. Touchless is fine in a pinch, but a gentle hand wash keeps the coating at its best."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "gallery",
+   "label": "Before & After",
+   "blurb": "Before and after photos of correction, coating and film.",
+   "sections": [
+    {
+     "type": "pageHero",
+     "kicker": "Before & after",
+     "title": "The difference, side by side",
+     "body": "Drag the sliders, then scroll through recent work from the bay."
+    },
+    {
+     "type": "beforeAfter",
+     "items": [
+      {
+       "src": "polish-black",
+       "caption": "Black hood · 2-Step + Coat 7",
+       "body": "Heavy swirls from automatic car washes. Two days in the bay."
+      },
+      {
+       "src": "polish-reflect",
+       "caption": "Dark grey sedan · 1-Step + Coat 5",
+       "body": "Haze and wash marks gone, deep reflections back."
+      },
+      {
+       "src": "buff-red",
+       "caption": "Red coupe door · 2-Step",
+       "body": "Single-stage red paint with oxidation and light scratches."
+      },
+      {
+       "src": "beads",
+       "caption": "Coat 5, six months on",
+       "body": "Still beading tightly after a winter of salt and slush."
+      }
+     ],
+     "note": "Before views on this sample site are simulated from the after photo, to show how the slider works."
+    },
+    {
+     "type": "gallery",
+     "kicker": "From the bay",
+     "title": "Recent work",
+     "images": [
+      {
+       "src": "polish-man",
+       "caption": "Final refine",
+       "tall": true
+      },
+      {
+       "src": "polisher",
+       "caption": "Paint correction",
+       "wide": true
+      },
+      {
+       "src": "beads",
+       "caption": "Six months on"
+      },
+      {
+       "src": "ppf-heat",
+       "caption": "Film, heat-set"
+      },
+      {
+       "src": "foam",
+       "caption": "Snow foam pre-wash",
+       "wide": true
+      },
+      {
+       "src": "polish-door",
+       "caption": "Door panel, 2-step"
+      },
+      {
+       "src": "ppf-hood",
+       "caption": "Full front film",
+       "tall": true
+      },
+      {
+       "src": "interior-seat",
+       "caption": "Interior detail"
+      },
+      {
+       "src": "polish-reflect",
+       "caption": "Deep reflections"
+      },
+      {
+       "src": "beads-2",
+       "caption": "Glass coating",
+       "wide": true
+      },
+      {
+       "src": "buff-red",
+       "caption": "Single-stage red"
+      },
+      {
+       "src": "ppf-hood-2",
+       "caption": "Edges wrapped"
+      },
+      {
+       "src": "polish-black",
+       "caption": "Black hood, corrected"
+      },
+      {
+       "src": "ppf-door",
+       "caption": "Door film"
+      }
+     ]
+    },
+    {
+     "type": "ctaBand",
+     "title": "Want results like these?",
+     "body": "Every car is different. Tell us about yours."
+    }
+   ]
+  },
+  {
+   "slug": "care-guide",
+   "label": "Care Guide",
+   "blurb": "How to wash and look after a ceramic-coated car.",
+   "sections": [
+    {
+     "type": "pageHero",
+     "image": "foam",
+     "kicker": "Care guide",
+     "title": "Keep it looking like day one",
+     "body": "A coating makes washing easy, not optional. Here is how we wash our own cars."
+    },
+    {
+     "type": "steps",
+     "kicker": "The safe wash",
+     "title": "Every two weeks, about 45 minutes",
+     "items": [
+      {
+       "title": "Rinse first",
+       "body": "Out of direct sun, with the paint cool. Rinse top to bottom to lift loose grit."
+      },
+      {
+       "title": "Snow foam",
+       "body": "Let a pH-neutral foam dwell for 3–5 minutes, then rinse. This removes most dirt without touching the paint."
+      },
+      {
+       "title": "Two buckets",
+       "body": "One with soapy water, one with clean rinse water, each with a grit guard. Wash top down with a soft mitt."
+      },
+      {
+       "title": "Wheels last",
+       "body": "Use a separate mitt and brush for wheels so brake dust never touches your paint."
+      },
+      {
+       "title": "Dry gently",
+       "body": "Blot with a large plush drying towel or use a blower. Never drag a dry towel across the paint."
+      },
+      {
+       "title": "Top up quarterly",
+       "body": "Every three months, use the coating booster in your care kit to refresh the slickness."
+      }
+     ]
+    },
+    {
+     "type": "columns",
+     "kicker": "Do and don't",
+     "title": "The short list",
+     "items": [
+      {
+       "title": "Please do",
+       "list": [
+        "Wash every 2 weeks, more in winter",
+        "Rinse off bird droppings within a day",
+        "Use pH-neutral soap only",
+        "Book your yearly inspection",
+        "Park in shade when you can"
+       ]
+      },
+      {
+       "title": "Please don't",
+       "list": [
+        "Use brush or tunnel car washes",
+        "Wash in direct summer sun",
+        "Use dish soap or degreasers on paint",
+        "Wipe dust off with a dry cloth",
+        "Let road salt sit for weeks"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "split",
+     "image": "beads-2",
+     "kicker": "Winter in Ontario",
+     "title": "Salt season tips",
+     "body": [
+      "Road salt is the biggest enemy of a coated car here. Rinse the lower panels and wheel wells weekly from December to March, even if it is just a quick spray at a self-serve bay.",
+      "Book a decontamination wash with us in April. We strip the winter grime, check the coating and top it up."
+     ],
+     "bullets": [
+      "Spring Decon Wash · $129",
+      "Coating Top-Up · $199",
+      "Maintenance Plan · $45/month"
+     ]
+    },
+    {
+     "type": "faq",
+     "title": "Care questions",
+     "items": [
+      {
+       "q": "Can I wax over a ceramic coating?",
+       "a": "You do not need to, and wax can hide the coating's water behaviour. Use the booster in your care kit instead."
+      },
+      {
+       "q": "What is in the care kit?",
+       "a": "Two wash mitts, a drying towel, pH-neutral soap, a coating booster and a printed copy of this guide."
+      },
+      {
+       "q": "What if I get a scratch?",
+       "a": "Light marks often polish out of the coating itself. Send us a photo and we will tell you honestly whether it needs a visit."
+      }
+     ]
+    },
+    {
+     "type": "ctaBand",
+     "title": "Rather leave it to us?",
+     "body": "Our maintenance plan includes a monthly hand wash and a yearly inspection.",
+     "cta": {
+      "label": "Get a quote",
+      "slug": "enquire"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "about",
+   "label": "The Bay",
+   "blurb": "About the Lacquerwell studio and team.",
+   "sections": [
+    {
+     "type": "pageHero",
+     "image": "polish-man",
+     "kicker": "The bay",
+     "title": "A small studio, on purpose",
+     "body": "One heated bay, three detailers and one car at a time."
+    },
+    {
+     "type": "split",
+     "image": "polish-reflect",
+     "title": "Why one car at a time?",
+     "body": [
+      "Nico Brandt opened Lacquerwell in 2018 after a decade at a busy dealership detail shop, where cars came in by the dozen and went out with new swirls.",
+      "Here, your car has the bay to itself: no overspray, no dust from the next job, and a detailer who knows every panel by the end."
+     ]
+    },
+    {
+     "type": "team",
+     "kicker": "The team",
+     "title": "Who will be working on your car",
+     "cols": 3,
+     "people": [
+      {
+       "name": "Nico Brandt",
+       "role": "Founder · Lead detailer",
+       "image": "polish-man",
+       "bio": "Certified in three coating systems and still does every final inspection himself.",
+       "tags": [
+        "2-step correction",
+        "Coatings"
+       ]
+      },
+      {
+       "name": "Jules Amari",
+       "role": "PPF installer",
+       "image": "ppf-heat",
+       "bio": "Patient and precise. Jules wraps edges so cleanly that clients ask if the film is on yet.",
+       "tags": [
+        "Paint protection film",
+        "Wrapped edges"
+       ]
+      },
+      {
+       "name": "Kai Moreau",
+       "role": "Detailer",
+       "image": "interior-seat",
+       "bio": "The interior specialist. Kai can get road salt out of carpet and coffee out of leather.",
+       "tags": [
+        "Interior detail",
+        "Maintenance plans"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "columns",
+     "kicker": "The bay",
+     "title": "What is inside",
+     "items": [
+      {
+       "title": "The space",
+       "list": [
+        "Heated, sealed bay at 20 °C",
+        "Filtered air to keep dust off fresh coatings",
+        "Lift for wheels-off work"
+       ]
+      },
+      {
+       "title": "The light",
+       "list": [
+        "Daylight-balanced ceiling panels",
+        "Handheld swirl-finder lights",
+        "Infrared curing lamps"
+       ]
+      },
+      {
+       "title": "Peace of mind",
+       "list": [
+        "Fully insured garage policy",
+        "Secure, alarmed building",
+        "Covered transporter for pick-up"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "visit",
+     "kicker": "Visit",
+     "title": "Find the studio",
+     "mapLabel": "Lacquerwell · Bay 6",
+     "address": [
+      "77 Kestrel Works Way, Bay 6",
+      "Mississauga, ON"
+     ],
+     "hours": [
+      [
+       "Monday – Friday",
+       "8:00 am – 6:00 pm"
+      ],
+      [
+       "Saturday",
+       "By appointment"
+      ],
+      [
+       "Sunday",
+       "Closed"
+      ]
+     ],
+     "contact": [
+      "(905) 555-0187",
+      "studio@lacquerwell.example.com"
+     ],
+     "notes": [
+      "Drop-offs from 8:00 am. Pick-ups until 6:00 pm.",
+      "Ring the buzzer at Bay 6; we will open the door."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "enquire",
+   "label": "Get a Quote",
+   "nav": false,
+   "blurb": "Request a quote for correction, coating, PPF or interior detail.",
+   "sections": [
+    {
+     "type": "pageHero",
+     "kicker": "Get a quote",
+     "title": "Tell us about your car",
+     "body": "We reply within one business day."
+    },
+    {
+     "type": "form",
+     "id": "quote",
+     "kicker": "Request a quote",
+     "title": "Tell us about your car",
+     "body": "Send a few details and, if you like, describe the paint. We reply within one business day with a plan and a fair price.",
+     "side": [
+      "No obligation and no pressure",
+      "Free walk-around before any work",
+      "$200 deposit holds your dates"
+     ],
+     "image": "polisher",
+     "submit": "Send my quote request",
+     "toast": "Thanks! This is a sample site, so nothing was sent. On a real site, Lacquerwell would email you a quote.",
+     "fields": [
+      {
+       "name": "name",
+       "label": "Your name",
+       "required": true
+      },
+      {
+       "name": "email",
+       "label": "Email",
+       "type": "email",
+       "required": true
+      },
+      {
+       "name": "phone",
+       "label": "Phone",
+       "type": "tel",
+       "placeholder": "(905) 555-0100"
+      },
+      {
+       "name": "vehicle",
+       "label": "Year, make and model",
+       "required": true,
+       "placeholder": "e.g. 2021 grey sedan"
+      },
+      {
+       "name": "colour",
+       "label": "Paint colour",
+       "placeholder": "e.g. Deep black"
+      },
+      {
+       "name": "age",
+       "label": "How is the paint?",
+       "type": "select",
+       "options": [
+        "New or nearly new",
+        "Light swirls",
+        "Heavy swirls or haze",
+        "Scratches I can feel",
+        "Not sure"
+       ]
+      },
+      {
+       "name": "services",
+       "label": "What are you interested in?",
+       "type": "chips",
+       "full": true,
+       "options": [
+        "Paint correction",
+        "Ceramic coating",
+        "PPF",
+        "Interior detail",
+        "Maintenance wash",
+        "Not sure yet"
+       ]
+      },
+      {
+       "name": "when",
+       "label": "When would you like it done?",
+       "type": "select",
+       "options": [
+        "As soon as possible",
+        "Within a month",
+        "Next season",
+        "Just pricing for now"
+       ]
+      },
+      {
+       "name": "pickup",
+       "label": "Need pick-up?",
+       "type": "select",
+       "options": [
+        "No, I will drop it off",
+        "Yes, please"
+       ]
+      },
+      {
+       "name": "notes",
+       "label": "Anything else?",
+       "type": "textarea",
+       "rows": 4,
+       "full": true,
+       "placeholder": "Tell us about any chips, scratches or areas you care most about."
+      }
+     ]
+    },
+    {
+     "type": "faq",
+     "kicker": "Good to know",
+     "title": "Questions, answered",
+     "items": [
+      {
+       "q": "How long will my car be with you?",
+       "a": "One day for an enhancement or interior detail, two to three days for correction and coating, and up to five days for full-body film. We will give you a firm date at drop-off."
+      },
+      {
+       "q": "Do I need correction before a ceramic coating?",
+       "a": "Yes. A coating locks in whatever is underneath, swirls included, so we always polish first. Even new cars usually need a light polish."
+      },
+      {
+       "q": "Is ceramic coating the same as PPF?",
+       "a": "No. A coating is a thin, hard layer that adds gloss and makes washing easy. Film is a thicker, flexible layer that stops rock chips. Many clients do film on the front and coating everywhere else."
+      },
+      {
+       "q": "Can I take it through a car wash after?",
+       "a": "Please avoid brush washes. Touchless is fine in a pinch, but a gentle hand wash keeps the coating at its best."
+      },
+      {
+       "q": "Do you offer pick-up?",
+       "a": "Yes, within 20 km of the studio for packages over $1,000, using a covered transporter."
+      },
+      {
+       "q": "What does the warranty cover?",
+       "a": "Coating warranties cover loss of gloss and water behaviour when the car is maintained as shown in our care guide, with yearly inspections. Film is covered for yellowing, cracking and peeling."
+      },
+      {
+       "q": "Do you need a deposit?",
+       "a": "A $200 deposit holds your dates. It comes off your final invoice."
+      }
+     ]
+    }
+   ]
   }
+ ],
+ "hero": {
+  "poster": "hero/poster.webp",
+  "desktop": {
+   "dir": "hero/d",
+   "count": 96
+  },
+  "mobile": {
+   "dir": "hero/m",
+   "count": 96
+  },
+  "scrollHeight": "420vh",
+  "beats": [
+   {
+    "from": 0.0,
+    "to": 0.2,
+    "pos": "top",
+    "kicker": "Lacquerwell Studio · Mississauga",
+    "text": "Paint, done properly."
+   },
+   {
+    "from": 0.34,
+    "to": 0.58,
+    "pos": "left",
+    "text": "Every swirl, corrected by hand."
+   },
+   {
+    "from": 0.74,
+    "to": 1.0,
+    "pos": "bottom",
+    "text": "Then sealed in glass.",
+    "sub": "Ceramic coating that keeps your finish deep, glossy and easy to wash for years."
+   }
+  ]
+ },
+ "home": {
+  "sections": [
+   {
+    "type": "strip",
+    "items": [
+     "Paint correction",
+     "Ceramic coating",
+     "Paint protection film",
+     "Interior detail",
+     "Mississauga"
+    ]
+   },
+   {
+    "type": "intro",
+    "kicker": "The studio",
+    "title": "One car at a time, under one hard light.",
+    "body": "We do not fix dents or sell cars. We take the paint you have, bring it back to its best, and protect it so it stays that way."
+   },
+   {
+    "type": "cards",
+    "cols": 3,
+    "items": [
+     {
+      "image": "polisher",
+      "meta": "1–3 days · from $450",
+      "title": "Correction",
+      "body": "Machine polishing to remove swirls, haze and light scratches. We measure the paint first and only take what we need.",
+      "link": {
+       "label": "See packages",
+       "slug": "services"
+      }
+     },
+     {
+      "image": "beads",
+      "meta": "3, 5 or 7 years · from $1,100",
+      "title": "Coating",
+      "body": "A hard ceramic layer that makes water bead and roll off, and keeps dirt from sticking.",
+      "link": {
+       "label": "See packages",
+       "slug": "services"
+      }
+     },
+     {
+      "image": "ppf-hood",
+      "meta": "1–5 days · from $1,450",
+      "title": "Paint protection film",
+      "body": "Clear, self-healing film on the panels that take the most chips.",
+      "link": {
+       "label": "See packages",
+       "slug": "services"
+      }
+     }
+    ]
+   },
+   {
+    "type": "beforeAfter",
+    "kicker": "Before & after",
+    "title": "Drag the slider",
+    "body": "Same panel, same light. Slide to see what correction and coating changes.",
+    "items": [
+     {
+      "src": "polish-black",
+      "caption": "Black hood · 2-Step + Coat 7",
+      "body": "Heavy swirls from automatic car washes. Two days in the bay."
+     },
+     {
+      "src": "polish-reflect",
+      "caption": "Dark grey sedan · 1-Step + Coat 5",
+      "body": "Haze and wash marks gone, deep reflections back."
+     }
+    ],
+    "note": "Before views on this sample site are simulated from the after photo, to show how the slider works."
+   },
+   {
+    "type": "split",
+    "image": "polish-door",
+    "kicker": "Why Lacquerwell",
+    "title": "Measured, not guessed",
+    "body": [
+     "Before any polisher touches your car, we read the paint depth on every panel and give you the numbers. Then we only remove what is needed to fix the defects, so there is clear coat left for the future."
+    ],
+    "bullets": [
+     "Heated, dust-controlled single bay",
+     "Daylight-balanced inspection lights",
+     "Photo report with every job",
+     "Fully insured while your car is with us"
+    ],
+    "cta": {
+     "label": "Our process",
+     "slug": "process"
+    }
+   },
+   {
+    "type": "stats",
+    "items": [
+     {
+      "value": "1,400+",
+      "label": "Cars finished"
+     },
+     {
+      "value": "1",
+      "label": "Car in the bay at a time"
+     },
+     {
+      "value": "7 yr",
+      "label": "Longest coating"
+     },
+     {
+      "value": "5.0",
+      "label": "Average rating"
+     }
+    ],
+    "disclaimer": "Sample figures for a fictional business."
+   },
+   {
+    "type": "reviews",
+    "kicker": "Kind words",
+    "title": "What clients say",
+    "summary": {
+     "score": "5.0",
+     "text": "from 186 client reviews (sample figures)"
+    },
+    "items": [
+     {
+      "text": "It looks better than the day I picked it up. The paint readings report was a nice touch, I knew exactly what they did.",
+      "name": "Daniel R.",
+      "meta": "2-Step + Coat 7 · Oakville"
+     },
+     {
+      "text": "Nico talked me out of the most expensive package because my car did not need it. That is why I will be back.",
+      "name": "Michelle T.",
+      "meta": "1-Step + Coat 5"
+     },
+     {
+      "text": "Full front PPF and I genuinely cannot find the edges. Highway chips are a non-issue now.",
+      "name": "Arjun M.",
+      "meta": "Full Front PPF"
+     }
+    ]
+   },
+   {
+    "type": "ctaBand",
+    "image": "polish-reflect",
+    "title": "Bring us the car you love.",
+    "body": "Send a few details and we will reply with a plan and a fair price.",
+    "cta2": {
+     "label": "See packages",
+     "slug": "services"
+    }
+   }
+  ]
+ },
+ "footer": {
+  "line": "Paint correction, ceramic coating and paint protection film. One car at a time.",
+  "phone": "(905) 555-0187",
+  "email": "studio@lacquerwell.example.com",
+  "address": [
+   "77 Kestrel Works Way, Bay 6",
+   "Mississauga, ON"
+  ],
+  "hours": [
+   "Mon–Fri 8–6",
+   "Sat by appointment",
+   "Sun closed"
+  ]
+ }
 }
